@@ -1,0 +1,736 @@
+{
+  "schemaVersion": "1.0",
+  "datasetName": "Event Software Reviews 2027 Event & Conference Software Benchmark Dataset",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": "Event Software Reviews",
+  "canonicalUrl": "https://eventsoftwarereviews.org/",
+  "methodologyUrl": "https://eventsoftwarereviews.org/how-we-review/",
+  "pricingReportUrl": "https://eventsoftwarereviews.org/reports/2027-event-conference-software-pricing-report/",
+  "lastVerified": "2026-12-24",
+  "rubricWeights": [
+    {
+      "key": "ticketing",
+      "label": "RSVP Speed & Ticketing Conversion",
+      "weightPercent": 25
+    },
+    {
+      "key": "pricing",
+      "label": "Fee Transparency & Total Net Payout",
+      "weightPercent": 20
+    },
+    {
+      "key": "conference",
+      "label": "Multi-Track Agendas, Badges & Sponsors",
+      "weightPercent": 20
+    },
+    {
+      "key": "checkin",
+      "label": "Door Check-In, Wallet Passes & Operations",
+      "weightPercent": 15
+    },
+    {
+      "key": "comms",
+      "label": "Reminders, Automation & AI Readiness",
+      "weightPercent": 10
+    },
+    {
+      "key": "setup",
+      "label": "Self-Serve Launch, Refunds & Support",
+      "weightPercent": 10
+    }
+  ],
+  "platforms": [
+    {
+      "rank": 1,
+      "coreLineup": true,
+      "slug": "whos-in",
+      "name": "Who's In Events & Conference",
+      "overallScore": 96.4,
+      "ratingOutOf5": 4.8,
+      "startingPrice": "$0 forever (Events) · $99/mo (Conference)",
+      "typicalEventCost": "2.7% flat paid tickets · $99/mo ($990/yr) Conference at 0% fee",
+      "contractTerms": "Events free forever; Conference month-to-month or annual (save 17%), cancel in 2 clicks",
+      "freeTrial": "Events free forever · Conference 14-day cardless trial",
+      "socialProof": "5.0★ on Google · 4.5★ on Trustpilot · Verified AI-ready public event pages",
+      "scores": {
+        "ticketing": 98,
+        "pricing": 99,
+        "conference": 95,
+        "checkin": 95,
+        "comms": 91,
+        "setup": 97
+      },
+      "trueCost": {
+        "baseMonthlyFee": "Events: $0/mo forever (unlimited events, RSVPs, waitlists, QR check-in, Wallet passes). Conference: $99/mo ($990/yr) Starter or $199/mo ($1,990/yr) Growth with unlimited attendees and 14-day cardless trial.",
+        "processingRate": "Events paid tickets: 2.7% flat Who's In fee (auto-refunded if you refund a ticket) + standard Stripe processing (~2.9% + $0.30 US). Conference tickets: 0% Who's In fee directly into your own Stripe account.",
+        "smsAddon": "$0 for automated confirmation, 7-day, night-before, and morning-of email reminders plus web notifications and automatic change updates.",
+        "brandedAppFee": "$0 (instant mobile-browser RSVPs, My Agenda pocket companion, Apple & Google Wallet passes, and offline-ready door QR scanning with zero app-download barrier)."
+      },
+      "reviewUrl": "https://eventsoftwarereviews.org/reviews/whos-in/",
+      "pricingUrl": "https://eventsoftwarereviews.org/pricing/whos-in-pricing/",
+      "officialUrl": "https://whos-in.app/events"
+    },
+    {
+      "rank": 2,
+      "coreLineup": true,
+      "slug": "luma",
+      "name": "Luma",
+      "overallScore": 82.1,
+      "ratingOutOf5": 4.1,
+      "startingPrice": "$0 (5% ticket fee) · $59/mo Plus",
+      "typicalEventCost": "5% paid ticket cut or $708/yr Plus + Stripe",
+      "contractTerms": "Free tier or annual/monthly Luma Plus ($59/mo annual)",
+      "freeTrial": "Free tier available (5% fee on paid tickets)",
+      "socialProof": "Popular across startup, AI, and design communities worldwide",
+      "scores": {
+        "ticketing": 89,
+        "pricing": 80,
+        "conference": 68,
+        "checkin": 86,
+        "comms": 84,
+        "setup": 89
+      },
+      "trueCost": {
+        "baseMonthlyFee": "Free tier ($0/mo) with 5% ticket cut | Luma Plus $59/mo billed annually ($708/yr) for 0% platform fee and higher invite limits.",
+        "processingRate": "5% platform fee on Luma Free + Stripe (~2.9% + $0.30 US); 0% platform fee on Luma Plus + Stripe.",
+        "smsAddon": "Email reminders included; SMS blasts require Luma Plus and carrier usage limits.",
+        "brandedAppFee": "$0 (clean mobile web + companion Luma app; removing Luma branding requires Plus)."
+      },
+      "reviewUrl": "https://eventsoftwarereviews.org/reviews/luma/",
+      "pricingUrl": "https://eventsoftwarereviews.org/pricing/luma-pricing/",
+      "officialUrl": "https://lu.ma"
+    },
+    {
+      "rank": 3,
+      "coreLineup": true,
+      "slug": "ticket-tailor",
+      "name": "Ticket Tailor",
+      "overallScore": 79.6,
+      "ratingOutOf5": 4,
+      "startingPrice": "$0/mo + $0.85/ticket PAYG",
+      "typicalEventCost": "$0.85/ticket PAYG (or $0.28-$0.65 prepaid) + Stripe",
+      "contractTerms": "Pay-as-you-go or prepaid ticket credit bundles",
+      "freeTrial": "Free for up to 5,000 free tickets/yr",
+      "socialProof": "Well-regarded UK/global independent box office with B Corp status",
+      "scores": {
+        "ticketing": 81,
+        "pricing": 90,
+        "conference": 62,
+        "checkin": 84,
+        "comms": 76,
+        "setup": 88
+      },
+      "trueCost": {
+        "baseMonthlyFee": "$0/mo pay-as-you-go ($0.85 per paid ticket) or prepaid credit bundles ($0.28-$0.65/ticket paid upfront). Free events free up to 5,000 tickets/yr.",
+        "processingRate": "Direct to Stripe, Square, or PayPal (~2.9% + $0.30 US) with zero percentage markup.",
+        "smsAddon": "Email confirmations included; SMS reminders require third-party Zapier/Twilio integrations.",
+        "brandedAppFee": "$0 (embeddable box office checkout + organizer Check-in app; no attendee agenda app)."
+      },
+      "reviewUrl": "https://eventsoftwarereviews.org/reviews/ticket-tailor/",
+      "pricingUrl": "https://eventsoftwarereviews.org/pricing/ticket-tailor-pricing/",
+      "officialUrl": "https://www.tickettailor.com"
+    },
+    {
+      "rank": 4,
+      "coreLineup": true,
+      "slug": "eventbrite",
+      "name": "Eventbrite",
+      "overallScore": 75.9,
+      "ratingOutOf5": 3.8,
+      "startingPrice": "$0/mo + 3.7% + $1.79/ticket",
+      "typicalEventCost": "3.7% + $1.79/ticket + 2.9% order fee + optional Pro ($15-$100/mo)",
+      "contractTerms": "Pay per ticket + optional monthly Pro subscriptions for email blasts",
+      "freeTrial": "Free for free events (marketing caps apply)",
+      "socialProof": "Largest public event directory; frequent organizer complaints over fee hikes",
+      "scores": {
+        "ticketing": 83,
+        "pricing": 58,
+        "conference": 70,
+        "checkin": 86,
+        "comms": 82,
+        "setup": 84
+      },
+      "trueCost": {
+        "baseMonthlyFee": "$0/mo base for listing events; Eventbrite Pro plans ($15-$100/mo) required to lift daily email marketing limits.",
+        "processingRate": "3.7% + $1.79 service fee per paid ticket PLUS 2.9% payment processing fee calculated on the entire order total (including the service fee).",
+        "smsAddon": "No native SMS; email campaigns beyond 250/day require Eventbrite Pro add-ons.",
+        "brandedAppFee": "$0 (uses Eventbrite's consumer marketplace app, which promotes competing nearby events to your attendees)."
+      },
+      "reviewUrl": "https://eventsoftwarereviews.org/reviews/eventbrite/",
+      "pricingUrl": "https://eventsoftwarereviews.org/pricing/eventbrite-pricing/",
+      "officialUrl": "https://www.eventbrite.com"
+    },
+    {
+      "rank": 5,
+      "coreLineup": true,
+      "slug": "whova",
+      "name": "Whova",
+      "overallScore": 75.1,
+      "ratingOutOf5": 3.8,
+      "startingPrice": "Quote only (~$2,200-$8,000+/event)",
+      "typicalEventCost": "~$3,500+/event license + 3.0% + $0.99 ticket fee + Stripe",
+      "contractTerms": "Per-event or annual sales contracts; no self-serve checkout",
+      "freeTrial": "Demo call required (no self-serve free trial)",
+      "socialProof": "Widely used by mid-size US trade associations and academic conferences",
+      "scores": {
+        "ticketing": 74,
+        "pricing": 54,
+        "conference": 92,
+        "checkin": 86,
+        "comms": 80,
+        "setup": 65
+      },
+      "trueCost": {
+        "baseMonthlyFee": "Quote-only: typically $2,000-$3,500+ for a 200-500 attendee conference, rising to $6,000-$10,000+ with sponsor lead retrieval, badge printing, and virtual hubs.",
+        "processingRate": "Whova Registration charges 3.0% + $0.99 per paid ticket plus Stripe card processing (~2.9% + $0.30).",
+        "smsAddon": "In-app push notifications included (requires attendees to install the Whova app); SMS add-ons extra.",
+        "brandedAppFee": "Core Whova app bundled in quote; white-label standalone app adds thousands per event."
+      },
+      "reviewUrl": "https://eventsoftwarereviews.org/reviews/whova/",
+      "pricingUrl": "https://eventsoftwarereviews.org/pricing/whova-pricing/",
+      "officialUrl": "https://whova.com"
+    },
+    {
+      "rank": 6,
+      "coreLineup": true,
+      "slug": "rsvpify",
+      "name": "RSVPify",
+      "overallScore": 74,
+      "ratingOutOf5": 3.7,
+      "startingPrice": "$0 (100-guest cap) · $24-$149/mo",
+      "typicalEventCost": "$49-$149/mo + 1.95% + $0.90/ticket + Stripe",
+      "contractTerms": "Monthly or annual subscriptions (steep tier jumps for branding/seating)",
+      "freeTrial": "Free tier capped at 100 guests",
+      "socialProof": "Longstanding option for corporate galas, weddings, and private dinners",
+      "scores": {
+        "ticketing": 80,
+        "pricing": 68,
+        "conference": 67,
+        "checkin": 78,
+        "comms": 76,
+        "setup": 77
+      },
+      "trueCost": {
+        "baseMonthlyFee": "Free up to 100 guests | Starter ~$24/mo annual ($39 monthly) | Plus ~$49/mo annual | Professional/Enterprise $149-$499/mo.",
+        "processingRate": "1.95% + $0.90 per paid ticket + Stripe card processing (~2.9% + $0.30 US).",
+        "smsAddon": "Email invites included; text messaging add-ons restricted to higher tiers.",
+        "brandedAppFee": "$0 (browser invite forms; white-label custom domains require higher paid plans)."
+      },
+      "reviewUrl": "https://eventsoftwarereviews.org/reviews/rsvpify/",
+      "pricingUrl": "https://eventsoftwarereviews.org/pricing/rsvpify-pricing/",
+      "officialUrl": "https://rsvpify.com"
+    },
+    {
+      "rank": 7,
+      "coreLineup": true,
+      "slug": "cvent",
+      "name": "Cvent",
+      "overallScore": 72.5,
+      "ratingOutOf5": 3.6,
+      "startingPrice": "Quote only (~$6,000-$25,000+/yr)",
+      "typicalEventCost": "~$7,500+/yr base contract + ~$5-$10/registrant + add-ons",
+      "contractTerms": "Annual or multi-year enterprise contracts; sales demo required",
+      "freeTrial": "Demo call only (no self-serve free trial)",
+      "socialProof": "Dominant incumbent for Fortune 500 conventions and hotel RFP sourcing",
+      "scores": {
+        "ticketing": 71,
+        "pricing": 46,
+        "conference": 94,
+        "checkin": 87,
+        "comms": 79,
+        "setup": 58
+      },
+      "trueCost": {
+        "baseMonthlyFee": "Quote-only annual contracts typically starting around $6,000-$10,000/yr for basic registration, escalating to $25,000-$100,000+/yr with Attendee Hub, OnArrival badge kiosks, and LeadCapture.",
+        "processingRate": "Per-registrant platform fees (~$3-$10/registrant) plus merchant gateway fees.",
+        "smsAddon": "Enterprise SMS and mobile push bundled only inside paid Attendee Hub modules.",
+        "brandedAppFee": "Attendee Hub mobile app & OnArrival badge kiosks quoted as separate enterprise add-ons."
+      },
+      "reviewUrl": "https://eventsoftwarereviews.org/reviews/cvent/",
+      "pricingUrl": "https://eventsoftwarereviews.org/pricing/cvent-pricing/",
+      "officialUrl": "https://www.cvent.com"
+    },
+    {
+      "rank": 8,
+      "coreLineup": true,
+      "slug": "meetup",
+      "name": "Meetup",
+      "overallScore": 68.1,
+      "ratingOutOf5": 3.4,
+      "startingPrice": "~$23-$45/mo per organizer group",
+      "typicalEventCost": "~$360/yr organizer subscription + ticketing fees",
+      "contractTerms": "Monthly or 6-month organizer subscriptions",
+      "freeTrial": "Short promotional discounts only (no free forever host tier)",
+      "socialProof": "Legacy community brand facing organizer churn after repeated price hikes",
+      "scores": {
+        "ticketing": 72,
+        "pricing": 65,
+        "conference": 52,
+        "checkin": 74,
+        "comms": 77,
+        "setup": 79
+      },
+      "trueCost": {
+        "baseMonthlyFee": "Meetup Standard ~$29.99-$44.99/mo monthly (or ~$23/mo billed semi-annually) just to keep one group alive, even for 100% free events.",
+        "processingRate": "PayPal/Stripe ticket fees plus Meetup service surcharges (~5%+ combined).",
+        "smsAddon": "Meetup app push notifications only (guests must install the Meetup app).",
+        "brandedAppFee": "$0 (locked inside Meetup's branded app; no custom event branding or Wallet passes)."
+      },
+      "reviewUrl": "https://eventsoftwarereviews.org/reviews/meetup/",
+      "pricingUrl": "https://eventsoftwarereviews.org/pricing/meetup-pricing/",
+      "officialUrl": "https://www.meetup.com"
+    },
+    {
+      "rank": 9,
+      "coreLineup": false,
+      "slug": "sched",
+      "name": "Sched",
+      "overallScore": 74.4,
+      "ratingOutOf5": 3.7,
+      "startingPrice": "~$250-$999/event (plus separate ticketing)",
+      "typicalEventCost": "$250-$999/event + separate Eventbrite/Stripe ticketing fees",
+      "contractTerms": "Per-event or annual multi-event plans",
+      "freeTrial": "Free sandbox testing available",
+      "socialProof": "Popular add-on schedule tool for education, nonprofit, and community conferences",
+      "scores": {
+        "ticketing": 66,
+        "pricing": 70,
+        "conference": 88,
+        "checkin": 78,
+        "comms": 70,
+        "setup": 76
+      },
+      "trueCost": {
+        "baseMonthlyFee": "Per-event plans starting ~$250 (small) to $999+ (mid-size/education) per event.",
+        "processingRate": "No built-in ticket box office; requires bolting on Eventbrite (3.7% + $1.79/ticket) or another registration vendor.",
+        "smsAddon": "Email & mobile schedule alerts; no native SMS.",
+        "brandedAppFee": "Web schedule included; branded app upgrade quoted separately."
+      },
+      "reviewUrl": "https://eventsoftwarereviews.org/reviews/sched/",
+      "pricingUrl": "https://eventsoftwarereviews.org/pricing/sched-pricing/",
+      "officialUrl": "https://sched.com"
+    },
+    {
+      "rank": 10,
+      "coreLineup": false,
+      "slug": "zeffy",
+      "name": "Zeffy",
+      "overallScore": 73.6,
+      "ratingOutOf5": 3.7,
+      "startingPrice": "$0 (registered nonprofits only)",
+      "typicalEventCost": "$0 organizer fee (optional buyer tips shown at checkout)",
+      "contractTerms": "Free for verified nonprofits (EIN / CRA / UK Charity No. required)",
+      "freeTrial": "Free forever for verified charities",
+      "socialProof": "Widely adopted by US/Canadian/UK registered charities and PTAs",
+      "scores": {
+        "ticketing": 76,
+        "pricing": 95,
+        "conference": 50,
+        "checkin": 72,
+        "comms": 68,
+        "setup": 80
+      },
+      "trueCost": {
+        "baseMonthlyFee": "$0/mo (strictly restricted to registered nonprofits with verified charity tax IDs).",
+        "processingRate": "$0 organizer fee (Zeffy absorbs card fees and asks ticket buyers for an optional ~15%-17% tip to Zeffy at checkout).",
+        "smsAddon": "Basic donor/receipt emails only.",
+        "brandedAppFee": "$0 (web fundraising forms only; no Wallet passes or attendee portal)."
+      },
+      "reviewUrl": "https://eventsoftwarereviews.org/reviews/zeffy/",
+      "pricingUrl": "https://eventsoftwarereviews.org/pricing/zeffy-pricing/",
+      "officialUrl": "https://www.zeffy.com"
+    },
+    {
+      "rank": 11,
+      "coreLineup": false,
+      "slug": "partiful",
+      "name": "Partiful",
+      "overallScore": 71.2,
+      "ratingOutOf5": 3.6,
+      "startingPrice": "$0 (casual social invites)",
+      "typicalEventCost": "$0 free invites (limited chip-in / US-UK ticket options)",
+      "contractTerms": "Free consumer app",
+      "freeTrial": "Free to use",
+      "socialProof": "Viral social invite app for Gen-Z and millennial house parties",
+      "scores": {
+        "ticketing": 82,
+        "pricing": 86,
+        "conference": 36,
+        "checkin": 62,
+        "comms": 78,
+        "setup": 92
+      },
+      "trueCost": {
+        "baseMonthlyFee": "$0/mo for casual social invitations.",
+        "processingRate": "Chip-in via Venmo/Cash App or limited US/UK ticket payouts; not a global Stripe Connect box office.",
+        "smsAddon": "Text blasts included for casual party guests (requires guest phone registration).",
+        "brandedAppFee": "$0 (playful consumer Partiful look; cannot remove Partiful party aesthetic for professional events)."
+      },
+      "reviewUrl": "https://eventsoftwarereviews.org/reviews/partiful/",
+      "pricingUrl": "https://eventsoftwarereviews.org/pricing/partiful-pricing/",
+      "officialUrl": "https://partiful.com"
+    },
+    {
+      "rank": 12,
+      "coreLineup": false,
+      "slug": "bizzabo",
+      "name": "Bizzabo",
+      "overallScore": 71.2,
+      "ratingOutOf5": 3.6,
+      "startingPrice": "Quote only (~$15,000+/yr)",
+      "typicalEventCost": "$15,000-$35,000+/yr annual enterprise license",
+      "contractTerms": "Annual enterprise contracts; multi-week onboarding",
+      "freeTrial": "Demo call only (no self-serve free trial)",
+      "socialProof": "Adopted by well-funded enterprise B2B SaaS marketing teams",
+      "scores": {
+        "ticketing": 70,
+        "pricing": 44,
+        "conference": 93,
+        "checkin": 86,
+        "comms": 78,
+        "setup": 56
+      },
+      "trueCost": {
+        "baseMonthlyFee": "Quote-only annual enterprise licenses starting around $15,000-$18,000/yr, scaling past $35,000+/yr with Klik smart badges and custom branding.",
+        "processingRate": "Connected merchant gateway fees plus contracted enterprise registration allocations.",
+        "smsAddon": "Enterprise mobile app push notifications bundled inside annual contract.",
+        "brandedAppFee": "Branded conference app & Klik smart wearable badges quoted at enterprise pricing."
+      },
+      "reviewUrl": "https://eventsoftwarereviews.org/reviews/bizzabo/",
+      "pricingUrl": "https://eventsoftwarereviews.org/pricing/bizzabo-pricing/",
+      "officialUrl": "https://www.bizzabo.com"
+    }
+  ],
+  "totalCostBenchmarksUsd": {
+    "community": {
+      "label": "Community Workshop / Supper Club",
+      "assumptions": {
+        "ticketsPerEvent": 100,
+        "ticketPriceUsd": 25,
+        "eventsPerYear": 1,
+        "conferenceMode": false,
+        "cardProcessingIncluded": true
+      },
+      "whosInSavingsVsEventbriteUsd": 182,
+      "whosInSavingsVsRivalAverageUsd": 1582,
+      "platforms": [
+        {
+          "costRank": 1,
+          "slug": "whos-in",
+          "name": "Who's In",
+          "totalCostUsd": 170,
+          "perTicketAllInUsd": 1.7,
+          "breakdown": {
+            "subscriptionUsd": 0,
+            "platformFeeUsd": 68,
+            "cardProcessingUsd": 103
+          }
+        },
+        {
+          "costRank": 2,
+          "slug": "ticket-tailor",
+          "name": "Ticket Tailor",
+          "totalCostUsd": 188,
+          "perTicketAllInUsd": 1.88,
+          "breakdown": {
+            "subscriptionUsd": 0,
+            "platformFeeUsd": 85,
+            "cardProcessingUsd": 103
+          }
+        },
+        {
+          "costRank": 3,
+          "slug": "luma",
+          "name": "Luma",
+          "totalCostUsd": 228,
+          "perTicketAllInUsd": 2.27,
+          "breakdown": {
+            "subscriptionUsd": 0,
+            "platformFeeUsd": 125,
+            "cardProcessingUsd": 103
+          }
+        },
+        {
+          "costRank": 4,
+          "slug": "rsvpify",
+          "name": "RSVPify",
+          "totalCostUsd": 290,
+          "perTicketAllInUsd": 2.9,
+          "breakdown": {
+            "subscriptionUsd": 49,
+            "platformFeeUsd": 139,
+            "cardProcessingUsd": 103
+          }
+        },
+        {
+          "costRank": 5,
+          "slug": "eventbrite",
+          "name": "Eventbrite",
+          "totalCostUsd": 352,
+          "perTicketAllInUsd": 3.52,
+          "breakdown": {
+            "subscriptionUsd": 0,
+            "platformFeeUsd": 272,
+            "cardProcessingUsd": 80
+          }
+        },
+        {
+          "costRank": 6,
+          "slug": "meetup",
+          "name": "Meetup",
+          "totalCostUsd": 625,
+          "perTicketAllInUsd": 6.25,
+          "breakdown": {
+            "subscriptionUsd": 360,
+            "platformFeeUsd": 163,
+            "cardProcessingUsd": 103
+          }
+        },
+        {
+          "costRank": 7,
+          "slug": "whova",
+          "name": "Whova",
+          "totalCostUsd": 2477,
+          "perTicketAllInUsd": 24.77,
+          "breakdown": {
+            "subscriptionUsd": 2200,
+            "platformFeeUsd": 174,
+            "cardProcessingUsd": 103
+          }
+        },
+        {
+          "costRank": 8,
+          "slug": "cvent",
+          "name": "Cvent",
+          "totalCostUsd": 8103,
+          "perTicketAllInUsd": 81.03,
+          "breakdown": {
+            "subscriptionUsd": 7500,
+            "platformFeeUsd": 500,
+            "cardProcessingUsd": 103
+          }
+        }
+      ]
+    },
+    "recurring": {
+      "label": "Monthly Live Show / Meetup Series",
+      "assumptions": {
+        "ticketsPerEvent": 120,
+        "ticketPriceUsd": 35,
+        "eventsPerYear": 6,
+        "conferenceMode": false,
+        "cardProcessingIncluded": true
+      },
+      "whosInSavingsVsEventbriteUsd": 1389,
+      "whosInSavingsVsRivalAverageUsd": 3054,
+      "platforms": [
+        {
+          "costRank": 1,
+          "slug": "ticket-tailor",
+          "name": "Ticket Tailor",
+          "totalCostUsd": 1559,
+          "perTicketAllInUsd": 2.17,
+          "breakdown": {
+            "subscriptionUsd": 0,
+            "platformFeeUsd": 612,
+            "cardProcessingUsd": 947
+          }
+        },
+        {
+          "costRank": 2,
+          "slug": "whos-in",
+          "name": "Who's In",
+          "totalCostUsd": 1627,
+          "perTicketAllInUsd": 2.26,
+          "breakdown": {
+            "subscriptionUsd": 0,
+            "platformFeeUsd": 680,
+            "cardProcessingUsd": 947
+          }
+        },
+        {
+          "costRank": 3,
+          "slug": "luma",
+          "name": "Luma",
+          "totalCostUsd": 1655,
+          "perTicketAllInUsd": 2.3,
+          "breakdown": {
+            "subscriptionUsd": 708,
+            "platformFeeUsd": 0,
+            "cardProcessingUsd": 947
+          }
+        },
+        {
+          "costRank": 4,
+          "slug": "rsvpify",
+          "name": "RSVPify",
+          "totalCostUsd": 2674,
+          "perTicketAllInUsd": 3.71,
+          "breakdown": {
+            "subscriptionUsd": 588,
+            "platformFeeUsd": 1139,
+            "cardProcessingUsd": 947
+          }
+        },
+        {
+          "costRank": 5,
+          "slug": "meetup",
+          "name": "Meetup",
+          "totalCostUsd": 2801,
+          "perTicketAllInUsd": 3.89,
+          "breakdown": {
+            "subscriptionUsd": 360,
+            "platformFeeUsd": 1494,
+            "cardProcessingUsd": 947
+          }
+        },
+        {
+          "costRank": 6,
+          "slug": "eventbrite",
+          "name": "Eventbrite",
+          "totalCostUsd": 3016,
+          "perTicketAllInUsd": 4.19,
+          "breakdown": {
+            "subscriptionUsd": 0,
+            "platformFeeUsd": 2221,
+            "cardProcessingUsd": 795
+          }
+        },
+        {
+          "costRank": 7,
+          "slug": "whova",
+          "name": "Whova",
+          "totalCostUsd": 9016,
+          "perTicketAllInUsd": 12.52,
+          "breakdown": {
+            "subscriptionUsd": 6600,
+            "platformFeeUsd": 1469,
+            "cardProcessingUsd": 947
+          }
+        },
+        {
+          "costRank": 8,
+          "slug": "cvent",
+          "name": "Cvent",
+          "totalCostUsd": 12047,
+          "perTicketAllInUsd": 16.73,
+          "breakdown": {
+            "subscriptionUsd": 7500,
+            "platformFeeUsd": 3600,
+            "cardProcessingUsd": 947
+          }
+        }
+      ]
+    },
+    "conference": {
+      "label": "Multi-Track Conference (300 Attendees)",
+      "assumptions": {
+        "ticketsPerEvent": 300,
+        "ticketPriceUsd": 150,
+        "eventsPerYear": 1,
+        "conferenceMode": true,
+        "cardProcessingIncluded": true
+      },
+      "whosInSavingsVsEventbriteUsd": 2077,
+      "whosInSavingsVsRivalAverageUsd": 2918,
+      "platforms": [
+        {
+          "costRank": 1,
+          "slug": "whos-in",
+          "name": "Who's In",
+          "totalCostUsd": 1494,
+          "perTicketAllInUsd": 4.98,
+          "breakdown": {
+            "subscriptionUsd": 99,
+            "platformFeeUsd": 0,
+            "cardProcessingUsd": 1395
+          }
+        },
+        {
+          "costRank": 2,
+          "slug": "ticket-tailor",
+          "name": "Ticket Tailor",
+          "totalCostUsd": 1650,
+          "perTicketAllInUsd": 5.5,
+          "breakdown": {
+            "subscriptionUsd": 0,
+            "platformFeeUsd": 255,
+            "cardProcessingUsd": 1395
+          }
+        },
+        {
+          "costRank": 3,
+          "slug": "luma",
+          "name": "Luma",
+          "totalCostUsd": 2103,
+          "perTicketAllInUsd": 7.01,
+          "breakdown": {
+            "subscriptionUsd": 708,
+            "platformFeeUsd": 0,
+            "cardProcessingUsd": 1395
+          }
+        },
+        {
+          "costRank": 4,
+          "slug": "rsvpify",
+          "name": "RSVPify",
+          "totalCostUsd": 2692,
+          "perTicketAllInUsd": 8.97,
+          "breakdown": {
+            "subscriptionUsd": 149,
+            "platformFeeUsd": 1148,
+            "cardProcessingUsd": 1395
+          }
+        },
+        {
+          "costRank": 5,
+          "slug": "eventbrite",
+          "name": "Eventbrite",
+          "totalCostUsd": 3571,
+          "perTicketAllInUsd": 11.9,
+          "breakdown": {
+            "subscriptionUsd": 0,
+            "platformFeeUsd": 2202,
+            "cardProcessingUsd": 1369
+          }
+        },
+        {
+          "costRank": 6,
+          "slug": "meetup",
+          "name": "Meetup",
+          "totalCostUsd": 3930,
+          "perTicketAllInUsd": 13.1,
+          "breakdown": {
+            "subscriptionUsd": 360,
+            "platformFeeUsd": 2175,
+            "cardProcessingUsd": 1395
+          }
+        },
+        {
+          "costRank": 7,
+          "slug": "whova",
+          "name": "Whova",
+          "totalCostUsd": 6542,
+          "perTicketAllInUsd": 21.81,
+          "breakdown": {
+            "subscriptionUsd": 3500,
+            "platformFeeUsd": 1647,
+            "cardProcessingUsd": 1395
+          }
+        },
+        {
+          "costRank": 8,
+          "slug": "cvent",
+          "name": "Cvent",
+          "totalCostUsd": 10395,
+          "perTicketAllInUsd": 34.65,
+          "breakdown": {
+            "subscriptionUsd": 7500,
+            "platformFeeUsd": 1500,
+            "cardProcessingUsd": 1395
+          }
+        }
+      ]
+    }
+  }
+}

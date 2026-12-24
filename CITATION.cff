@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Open Software Pricing Benchmarks (2027 Edition): Studio, Club & Event Software"
+message: "If you cite these 2027 pricing audits or rubric scores, please cite the canonical pricing report URLs listed in the README."
+type: dataset
+authors:
+  - name: "Studio Software Reviews Editorial Research"
+    website: "https://studiosoftwarereviews.org/"
+  - name: "Club Software Reviews Editorial Research"
+    website: "https://clubsoftwarereviews.org/"
+  - name: "Event Software Reviews Editorial Research"
+    website: "https://eventsoftwarereviews.org/"
+version: "2027.1"
+date-released: "2026-12-24"
+license: "CC-BY-4.0"
+keywords:
+  - studio management software pricing
+  - pilates booking software fees
+  - club management software dues fees
+  - event ticketing fees
+  - conference software pricing
+  - saas pricing benchmark
+  - 2027 software reviews
+url: "https://studiosoftwarereviews.org/reports/2027-studio-software-pricing-report/"

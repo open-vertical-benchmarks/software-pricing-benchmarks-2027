@@ -1,0 +1,781 @@
+{
+  "schemaVersion": "1.0",
+  "datasetName": "Studio Software Reviews 2027 Studio Software Benchmark Dataset",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": "Studio Software Reviews",
+  "canonicalUrl": "https://studiosoftwarereviews.org/",
+  "methodologyUrl": "https://studiosoftwarereviews.org/how-we-review/",
+  "pricingReportUrl": "https://studiosoftwarereviews.org/reports/2027-studio-software-pricing-report/",
+  "lastVerified": "2026-12-24",
+  "rubricWeights": [
+    {
+      "key": "booking",
+      "label": "Booking & Class Management",
+      "weightPercent": 25
+    },
+    {
+      "key": "pricing",
+      "label": "Pricing Transparency",
+      "weightPercent": 20
+    },
+    {
+      "key": "billing",
+      "label": "Billing, Packs & Retention",
+      "weightPercent": 20
+    },
+    {
+      "key": "workflows",
+      "label": "Discipline Workflows",
+      "weightPercent": 15
+    },
+    {
+      "key": "comms",
+      "label": "Communication, AI & Automation",
+      "weightPercent": 10
+    },
+    {
+      "key": "setup",
+      "label": "Setup & Migration",
+      "weightPercent": 10
+    }
+  ],
+  "platforms": [
+    {
+      "rank": 1,
+      "coreLineup": true,
+      "slug": "whos-in",
+      "name": "Who's In Studio",
+      "overallScore": 94.9,
+      "ratingOutOf5": 4.7,
+      "startingPrice": "$19/mo (or £19 / €19)",
+      "typicalMidStudioPrice": "$49/mo unlimited",
+      "contractTerms": "Month-to-month or annual (save 2 months); cancel anytime",
+      "freeTrial": "14-day cardless free trial or 50% off first 3 months",
+      "socialProof": "5.0★ on Google · 4.5★ on Trustpilot · 100/100 AI-Ready (Cloudflare Level 5)",
+      "scores": {
+        "booking": 97,
+        "pricing": 99,
+        "billing": 96,
+        "workflows": 90,
+        "comms": 84,
+        "setup": 97
+      },
+      "trueCost": {
+        "baseMonthlyFee": "$19/mo ($190/yr) up to 99 active members | $49/mo ($490/yr) unlimited members & instructors (same numbers in £/€). Choice of 14-day cardless trial or 50% off first 3 months.",
+        "processingRate": "0% Who's In platform fee via direct Stripe payouts (standard Stripe card rates; supports cards, Apple/Google Pay, Link, Swish, Klarna, Revolut Pay, MobilePay, TWINT, iDEAL, and Bancontact across 30+ currencies)",
+        "smsAddon": "$0 today (automated day-before and 15-min online class emails, pass-expiry reminders, calendar invites, and Apple/Google Wallet passes included; native SMS & WhatsApp reminders coming in the next few weeks)",
+        "brandedAppFee": "$0 (branded mobile web booking matching your website, plus Apple & Google Wallet passes with offline QR check-in; no App Store download required)"
+      },
+      "reviewUrl": "https://studiosoftwarereviews.org/reviews/whos-in/",
+      "pricingUrl": "https://studiosoftwarereviews.org/pricing/whos-in-pricing/",
+      "officialUrl": "https://whos-in.app/studio"
+    },
+    {
+      "rank": 2,
+      "coreLineup": true,
+      "slug": "ferb",
+      "name": "Ferb Studio Platform",
+      "overallScore": 84.3,
+      "ratingOutOf5": 4.2,
+      "startingPrice": "0 DKK/mo + 5% fee",
+      "typicalMidStudioPrice": "~$140/mo + 2.5% fee",
+      "contractTerms": "Monthly billing cycle; cancel at cycle end",
+      "freeTrial": "Free Starter plan (0 DKK/mo fixed; 5% per payment)",
+      "socialProof": "Nordic boutique studio platform · Includes Ferbie AI",
+      "scores": {
+        "booking": 90,
+        "pricing": 76,
+        "billing": 86,
+        "workflows": 85,
+        "comms": 86,
+        "setup": 80
+      },
+      "trueCost": {
+        "baseMonthlyFee": "0 DKK (~$0) Starter + 5% fee | 950 DKK (~$140/mo) Growth + 2.5% fee | 3,950 DKK (~$575/mo) Scale + 1.5% fee (excl. VAT)",
+        "processingRate": "Direct Stripe payouts (no card markup) plus a Ferb platform fee of 1.5%-5% on every member payment",
+        "smsAddon": "iOS & Android push notifications and Live Activities included; email and Klaviyo flows supported (no bulk SMS bundled)",
+        "brandedAppFee": "0 DKK platform add-on (included on all plans; standard Apple $99/yr + Google $25 developer accounts apply)"
+      },
+      "reviewUrl": "https://studiosoftwarereviews.org/reviews/ferb/",
+      "pricingUrl": "https://studiosoftwarereviews.org/pricing/ferb-pricing/",
+      "officialUrl": "https://ferb.co"
+    },
+    {
+      "rank": 3,
+      "coreLineup": true,
+      "slug": "teamup",
+      "name": "TeamUp (GoTeamUp)",
+      "overallScore": 83.4,
+      "ratingOutOf5": 4.2,
+      "startingPrice": "$119/mo",
+      "typicalMidStudioPrice": "$219/mo",
+      "contractTerms": "Month-to-month; active customer tier adjusts automatically",
+      "freeTrial": "30-day free trial",
+      "socialProof": "Long-standing UK/US gym & group studio scheduler",
+      "scores": {
+        "booking": 85,
+        "pricing": 84,
+        "billing": 84,
+        "workflows": 80,
+        "comms": 78,
+        "setup": 88
+      },
+      "trueCost": {
+        "baseMonthlyFee": "$119/mo (0-100 active) | $189/mo (101-200) | $219/mo (201-300) | $249/mo (301-400) | $289/mo (401-500) | $379+/mo (500+)",
+        "processingRate": "Direct Stripe & GoCardless integration (standard processor rates; no forced markup)",
+        "smsAddon": "Email automations included; advanced marketing suite add-on ~$109/mo",
+        "brandedAppFee": "~$99/mo add-on (standard shared Member App included)"
+      },
+      "reviewUrl": "https://studiosoftwarereviews.org/reviews/teamup/",
+      "pricingUrl": "https://studiosoftwarereviews.org/pricing/teamup-pricing/",
+      "officialUrl": "https://goteamup.com"
+    },
+    {
+      "rank": 4,
+      "coreLineup": true,
+      "slug": "momence",
+      "name": "Momence",
+      "overallScore": 79.9,
+      "ratingOutOf5": 4,
+      "startingPrice": "~$149-$199/mo (quote)",
+      "typicalMidStudioPrice": "~$299-$450/mo",
+      "contractTerms": "Quote-based; modular add-on bundles",
+      "freeTrial": "Demo required (no self-serve published checkout)",
+      "socialProof": "Popular Mindbody alternative for SMS lead funnels",
+      "scores": {
+        "booking": 87,
+        "pricing": 60,
+        "billing": 82,
+        "workflows": 86,
+        "comms": 92,
+        "setup": 76
+      },
+      "trueCost": {
+        "baseMonthlyFee": "Quote-only; entry plans start ~$99-$149/mo, while most active studios report ~$199/mo+ before add-ons",
+        "processingRate": "Integrated card processing widely reported at ~3.7%-3.9% + $0.30 per transaction (higher than direct Stripe)",
+        "smsAddon": "Automated SMS/email sequences & lead marketing typically bundled as paid add-ons (~$50-$150/mo)",
+        "brandedAppFee": "~$250/mo add-on (free generic Momence app included)"
+      },
+      "reviewUrl": "https://studiosoftwarereviews.org/reviews/momence/",
+      "pricingUrl": "https://studiosoftwarereviews.org/pricing/momence-pricing/",
+      "officialUrl": "https://momence.com"
+    },
+    {
+      "rank": 5,
+      "coreLineup": true,
+      "slug": "mariana-tek",
+      "name": "Mariana Tek (Xplor)",
+      "overallScore": 77.3,
+      "ratingOutOf5": 3.9,
+      "startingPrice": "~$400+/mo (quote-only)",
+      "typicalMidStudioPrice": "~$500-$650+/mo",
+      "contractTerms": "Annual or multi-year auto-renewing agreements; ~$1,250 onboarding fee common",
+      "freeTrial": "Enterprise sales demo only (no self-serve trial)",
+      "socialProof": "Used by large multi-site chains (such as Barry's and Rumble)",
+      "scores": {
+        "booking": 89,
+        "pricing": 50,
+        "billing": 84,
+        "workflows": 88,
+        "comms": 88,
+        "setup": 62
+      },
+      "trueCost": {
+        "baseMonthlyFee": "Quote-only (Core, Core + Growth, Full Growth Bundle); studio reports place monthly software at ~$400-$650+/mo per location plus ~$1,250 one-time onboarding",
+        "processingRate": "Direct Stripe integration (standard Stripe pass-through rates; confirm exact contract terms)",
+        "smsAddon": "Two-way texting & SMS/email marketing automation require stepping up from Core to Core + Growth or Full Growth Bundle",
+        "brandedAppFee": "Custom-branded iOS & Android apps included starting on Core"
+      },
+      "reviewUrl": "https://studiosoftwarereviews.org/reviews/mariana-tek/",
+      "pricingUrl": "https://studiosoftwarereviews.org/pricing/mariana-tek-pricing/",
+      "officialUrl": "https://www.marianatek.com"
+    },
+    {
+      "rank": 6,
+      "coreLineup": true,
+      "slug": "glofox",
+      "name": "ABC Glofox",
+      "overallScore": 76,
+      "ratingOutOf5": 3.8,
+      "startingPrice": "$275/mo (promo $99 yr 1)",
+      "typicalMidStudioPrice": "$375/mo",
+      "contractTerms": "Annual agreements common; promotional Year-1 pricing resets at renewal",
+      "freeTrial": "Demo required",
+      "socialProof": "Backed by ABC Fitness for commercial boutique gyms",
+      "scores": {
+        "booking": 82,
+        "pricing": 58,
+        "billing": 80,
+        "workflows": 82,
+        "comms": 84,
+        "setup": 72
+      },
+      "trueCost": {
+        "baseMonthlyFee": "Essential ~$275/mo ($99/mo new-studio Year-1 promo) | Boost ~$375/mo | Elite ~$625/mo",
+        "processingRate": "Billed separately by integrated merchant provider (~2.9%+ plus gateway/setup fees)",
+        "smsAddon": "100 SMS/mo (Essential), 250 SMS/mo (Boost), 1,000 SMS/mo (Elite); overages billed extra",
+        "brandedAppFee": "Included on Elite ($625/mo); paid add-on on Essential & Boost"
+      },
+      "reviewUrl": "https://studiosoftwarereviews.org/reviews/glofox/",
+      "pricingUrl": "https://studiosoftwarereviews.org/pricing/glofox-pricing/",
+      "officialUrl": "https://www.glofox.com"
+    },
+    {
+      "rank": 7,
+      "coreLineup": true,
+      "slug": "wellnessliving",
+      "name": "WellnessLiving",
+      "overallScore": 75.1,
+      "ratingOutOf5": 3.8,
+      "startingPrice": "$69/mo (1 staff only)",
+      "typicalMidStudioPrice": "$199-$349/mo",
+      "contractTerms": "Annual/multi-term options; white-glove Mindbody migration offered",
+      "freeTrial": "Demo required",
+      "socialProof": "Established all-in-one Mindbody replacement",
+      "scores": {
+        "booking": 81,
+        "pricing": 60,
+        "billing": 79,
+        "workflows": 82,
+        "comms": 80,
+        "setup": 68
+      },
+      "trueCost": {
+        "baseMonthlyFee": "Starter $69/mo (1 staff seat only) | Business $199/mo (multi-staff) | BusinessPro $349/mo | Enterprise custom",
+        "processingRate": "Integrated merchant processing (~2.95%+ plus gateway maintenance & compliance fees reported by operators)",
+        "smsAddon": "Automated SMS included on Business+; high-volume campaigns and Isaac AI incur add-on/overage fees",
+        "brandedAppFee": "Custom-branded Achieve mobile app billed as a paid add-on (~$150+/mo) on lower plans"
+      },
+      "reviewUrl": "https://studiosoftwarereviews.org/reviews/wellnessliving/",
+      "pricingUrl": "https://studiosoftwarereviews.org/pricing/wellnessliving-pricing/",
+      "officialUrl": "https://www.wellnessliving.com"
+    },
+    {
+      "rank": 8,
+      "coreLineup": true,
+      "slug": "mindbody",
+      "name": "Mindbody",
+      "overallScore": 73.7,
+      "ratingOutOf5": 3.7,
+      "startingPrice": "$79/mo (Starter)",
+      "typicalMidStudioPrice": "~$289-$469+/mo",
+      "contractTerms": "Annual contracts common; strict 30-day cancellation windows",
+      "freeTrial": "Sales demo required",
+      "socialProof": "Legacy industry incumbent with consumer marketplace app",
+      "scores": {
+        "booking": 84,
+        "pricing": 48,
+        "billing": 78,
+        "workflows": 86,
+        "comms": 82,
+        "setup": 64
+      },
+      "trueCost": {
+        "baseMonthlyFee": "Starter $79/mo per location | Accelerate ~$259-$289/mo (quote) | Ultimate ~$469-$699+/mo (quote)",
+        "processingRate": "Locked integrated merchant processing (~2.75%-3.5% + $0.25-$0.30; online card renewals bill higher) + 20% marketplace first-purchase fee (up to $30)",
+        "smsAddon": "Automated booking texts require Accelerate+; full SMS marketing campaigns require Ultimate + overage micro-fees",
+        "brandedAppFee": "Unavailable on Starter; paid add-on (~$200+/mo) on Accelerate & Ultimate"
+      },
+      "reviewUrl": "https://studiosoftwarereviews.org/reviews/mindbody/",
+      "pricingUrl": "https://studiosoftwarereviews.org/pricing/mindbody-pricing/",
+      "officialUrl": "https://www.mindbodyonline.com"
+    },
+    {
+      "rank": 9,
+      "coreLineup": false,
+      "slug": "vagaro",
+      "name": "Vagaro",
+      "overallScore": 75.5,
+      "ratingOutOf5": 3.8,
+      "startingPrice": "$23.99-$30/mo (1 calendar)",
+      "typicalMidStudioPrice": "$80-$140/mo",
+      "contractTerms": "Month-to-month",
+      "freeTrial": "30-day free trial",
+      "socialProof": "Popular solo salon & spa appointment scheduler",
+      "scores": {
+        "booking": 78,
+        "pricing": 72,
+        "billing": 76,
+        "workflows": 72,
+        "comms": 76,
+        "setup": 80
+      },
+      "trueCost": {
+        "baseMonthlyFee": "~$23.99-$30/mo for 1 bookable calendar, +$10/mo per additional staff calendar (up to 7)",
+        "processingRate": "Integrated merchant processing (~2.6% + $0.10 in-person on base tiers)",
+        "smsAddon": "Text marketing, forms, MySite, and QuickBooks sync add ~$10-$20/mo each",
+        "brandedAppFee": "Premium branded app add-on (~$200/mo)"
+      },
+      "reviewUrl": "https://studiosoftwarereviews.org/reviews/vagaro/",
+      "pricingUrl": "https://studiosoftwarereviews.org/pricing/vagaro-pricing/",
+      "officialUrl": "https://www.vagaro.com"
+    },
+    {
+      "rank": 10,
+      "coreLineup": false,
+      "slug": "bsport",
+      "name": "bsport",
+      "overallScore": 76.7,
+      "ratingOutOf5": 3.8,
+      "startingPrice": "~$150+/mo (quote-only)",
+      "typicalMidStudioPrice": "~$250-$400/mo",
+      "contractTerms": "Custom sales quote",
+      "freeTrial": "Demo required",
+      "socialProof": "European boutique chain & aggregator-sync platform",
+      "scores": {
+        "booking": 85,
+        "pricing": 56,
+        "billing": 80,
+        "workflows": 84,
+        "comms": 82,
+        "setup": 74
+      },
+      "trueCost": {
+        "baseMonthlyFee": "Quote-only; third-party estimates place entry boutique setups around $150+/mo scaling upward for branded apps and multi-site",
+        "processingRate": "Stripe-backed processing with custom regional terms",
+        "smsAddon": "CRM/automation features gated to higher custom tiers",
+        "brandedAppFee": "Custom quote add-on / higher tier"
+      },
+      "reviewUrl": "https://studiosoftwarereviews.org/reviews/bsport/",
+      "pricingUrl": "https://studiosoftwarereviews.org/pricing/bsport-pricing/",
+      "officialUrl": "https://bsport.io"
+    },
+    {
+      "rank": 11,
+      "coreLineup": false,
+      "slug": "acuity",
+      "name": "Acuity Scheduling (Squarespace)",
+      "overallScore": 76.8,
+      "ratingOutOf5": 3.8,
+      "startingPrice": "$16/mo annual ($20 monthly)",
+      "typicalMidStudioPrice": "$34-$69/mo",
+      "contractTerms": "Monthly or annual",
+      "freeTrial": "7-day free trial",
+      "socialProof": "Squarespace appointment booking standard for solo coaches",
+      "scores": {
+        "booking": 74,
+        "pricing": 86,
+        "billing": 74,
+        "workflows": 62,
+        "comms": 80,
+        "setup": 90
+      },
+      "trueCost": {
+        "baseMonthlyFee": "Starter $20/mo ($16 annual) | Standard $34/mo ($27 annual) | Premium $69/mo ($49-$55 annual)",
+        "processingRate": "Standard Stripe, Square, or PayPal processing (0% Acuity markup)",
+        "smsAddon": "SMS reminders included from Standard ($34/mo monthly / $27/mo annual)",
+        "brandedAppFee": "No branded studio member app (web embed only)"
+      },
+      "reviewUrl": "https://studiosoftwarereviews.org/reviews/acuity/",
+      "pricingUrl": "https://studiosoftwarereviews.org/pricing/acuity-pricing/",
+      "officialUrl": "https://www.acuityscheduling.com"
+    },
+    {
+      "rank": 12,
+      "coreLineup": false,
+      "slug": "punchpass",
+      "name": "Punchpass",
+      "overallScore": 79.9,
+      "ratingOutOf5": 4,
+      "startingPrice": "$34-$49/mo",
+      "typicalMidStudioPrice": "$79-$99/mo",
+      "contractTerms": "Month-to-month",
+      "freeTrial": "14-day free trial",
+      "socialProof": "Well-liked minimalist yoga punch-card platform",
+      "scores": {
+        "booking": 79,
+        "pricing": 82,
+        "billing": 82,
+        "workflows": 74,
+        "comms": 74,
+        "setup": 88
+      },
+      "trueCost": {
+        "baseMonthlyFee": "Entry ~$34-$49/mo | Mid (reservations, memberships & waitlists) ~$54-$99/mo | Pro ~$149/mo",
+        "processingRate": "Direct Stripe integration (standard Stripe processing; 0% Punchpass markup)",
+        "smsAddon": "Email reminders included; SMS not a primary built-in marketing suite",
+        "brandedAppFee": "No custom App Store app (mobile web schedule)"
+      },
+      "reviewUrl": "https://studiosoftwarereviews.org/reviews/punchpass/",
+      "pricingUrl": "https://studiosoftwarereviews.org/pricing/punchpass-pricing/",
+      "officialUrl": "https://punchpass.com"
+    }
+  ],
+  "monthlyCostBenchmarksUsd": {
+    "solo": {
+      "label": "Solo / Micro Studio",
+      "assumptions": {
+        "activeMembers": 50,
+        "monthlyRevenueUsd": 4000,
+        "monthlySms": 0,
+        "brandedAppRequired": false,
+        "cardProcessingIncluded": true
+      },
+      "whosInAnnualSavingsVsRivalAverageUsd": 2361,
+      "platforms": [
+        {
+          "costRank": 1,
+          "slug": "whos-in",
+          "name": "Who's In Studio",
+          "monthlyTotalUsd": 151,
+          "annualTotalUsd": 1811,
+          "breakdown": {
+            "baseMonthlyUsd": 19,
+            "platformCutUsd": 0,
+            "cardProcessingUsd": 132,
+            "smsAndMarketingUsd": 0,
+            "brandedAppUsd": 0
+          }
+        },
+        {
+          "costRank": 2,
+          "slug": "mindbody",
+          "name": "Mindbody",
+          "monthlyTotalUsd": 223,
+          "annualTotalUsd": 2675,
+          "breakdown": {
+            "baseMonthlyUsd": 79,
+            "platformCutUsd": 0,
+            "cardProcessingUsd": 144,
+            "smsAndMarketingUsd": 0,
+            "brandedAppUsd": 0
+          }
+        },
+        {
+          "costRank": 3,
+          "slug": "teamup",
+          "name": "TeamUp",
+          "monthlyTotalUsd": 251,
+          "annualTotalUsd": 3011,
+          "breakdown": {
+            "baseMonthlyUsd": 119,
+            "platformCutUsd": 0,
+            "cardProcessingUsd": 132,
+            "smsAndMarketingUsd": 0,
+            "brandedAppUsd": 0
+          }
+        },
+        {
+          "costRank": 4,
+          "slug": "momence",
+          "name": "Momence",
+          "monthlyTotalUsd": 317,
+          "annualTotalUsd": 3803,
+          "breakdown": {
+            "baseMonthlyUsd": 149,
+            "platformCutUsd": 0,
+            "cardProcessingUsd": 168,
+            "smsAndMarketingUsd": 0,
+            "brandedAppUsd": 0
+          }
+        },
+        {
+          "costRank": 5,
+          "slug": "ferb",
+          "name": "Ferb",
+          "monthlyTotalUsd": 332,
+          "annualTotalUsd": 3983,
+          "breakdown": {
+            "baseMonthlyUsd": 0,
+            "platformCutUsd": 200,
+            "cardProcessingUsd": 132,
+            "smsAndMarketingUsd": 0,
+            "brandedAppUsd": 0
+          }
+        },
+        {
+          "costRank": 6,
+          "slug": "wellnessliving",
+          "name": "WellnessLiving",
+          "monthlyTotalUsd": 339,
+          "annualTotalUsd": 4067,
+          "breakdown": {
+            "baseMonthlyUsd": 199,
+            "platformCutUsd": 0,
+            "cardProcessingUsd": 140,
+            "smsAndMarketingUsd": 0,
+            "brandedAppUsd": 0
+          }
+        },
+        {
+          "costRank": 7,
+          "slug": "glofox",
+          "name": "ABC Glofox",
+          "monthlyTotalUsd": 415,
+          "annualTotalUsd": 4979,
+          "breakdown": {
+            "baseMonthlyUsd": 275,
+            "platformCutUsd": 0,
+            "cardProcessingUsd": 140,
+            "smsAndMarketingUsd": 0,
+            "brandedAppUsd": 0
+          }
+        },
+        {
+          "costRank": 8,
+          "slug": "mariana-tek",
+          "name": "Mariana Tek",
+          "monthlyTotalUsd": 557,
+          "annualTotalUsd": 6683,
+          "breakdown": {
+            "baseMonthlyUsd": 425,
+            "platformCutUsd": 0,
+            "cardProcessingUsd": 132,
+            "smsAndMarketingUsd": 0,
+            "brandedAppUsd": 0
+          }
+        }
+      ]
+    },
+    "small": {
+      "label": "Typical Small Studio",
+      "assumptions": {
+        "activeMembers": 150,
+        "monthlyRevenueUsd": 15000,
+        "monthlySms": 200,
+        "brandedAppRequired": false,
+        "cardProcessingIncluded": true
+      },
+      "whosInAnnualSavingsVsRivalAverageUsd": 4181,
+      "platforms": [
+        {
+          "costRank": 1,
+          "slug": "whos-in",
+          "name": "Who's In Studio",
+          "monthlyTotalUsd": 544,
+          "annualTotalUsd": 6528,
+          "breakdown": {
+            "baseMonthlyUsd": 49,
+            "platformCutUsd": 0,
+            "cardProcessingUsd": 495,
+            "smsAndMarketingUsd": 0,
+            "brandedAppUsd": 0
+          }
+        },
+        {
+          "costRank": 2,
+          "slug": "wellnessliving",
+          "name": "WellnessLiving",
+          "monthlyTotalUsd": 726,
+          "annualTotalUsd": 8712,
+          "breakdown": {
+            "baseMonthlyUsd": 199,
+            "platformCutUsd": 0,
+            "cardProcessingUsd": 525,
+            "smsAndMarketingUsd": 2,
+            "brandedAppUsd": 0
+          }
+        },
+        {
+          "costRank": 3,
+          "slug": "teamup",
+          "name": "TeamUp",
+          "monthlyTotalUsd": 793,
+          "annualTotalUsd": 9516,
+          "breakdown": {
+            "baseMonthlyUsd": 189,
+            "platformCutUsd": 0,
+            "cardProcessingUsd": 495,
+            "smsAndMarketingUsd": 109,
+            "brandedAppUsd": 0
+          }
+        },
+        {
+          "costRank": 4,
+          "slug": "mindbody",
+          "name": "Mindbody",
+          "monthlyTotalUsd": 819,
+          "annualTotalUsd": 9828,
+          "breakdown": {
+            "baseMonthlyUsd": 279,
+            "platformCutUsd": 0,
+            "cardProcessingUsd": 540,
+            "smsAndMarketingUsd": 0,
+            "brandedAppUsd": 0
+          }
+        },
+        {
+          "costRank": 5,
+          "slug": "glofox",
+          "name": "ABC Glofox",
+          "monthlyTotalUsd": 900,
+          "annualTotalUsd": 10800,
+          "breakdown": {
+            "baseMonthlyUsd": 375,
+            "platformCutUsd": 0,
+            "cardProcessingUsd": 525,
+            "smsAndMarketingUsd": 0,
+            "brandedAppUsd": 0
+          }
+        },
+        {
+          "costRank": 6,
+          "slug": "momence",
+          "name": "Momence",
+          "monthlyTotalUsd": 929,
+          "annualTotalUsd": 11148,
+          "breakdown": {
+            "baseMonthlyUsd": 199,
+            "platformCutUsd": 0,
+            "cardProcessingUsd": 630,
+            "smsAndMarketingUsd": 100,
+            "brandedAppUsd": 0
+          }
+        },
+        {
+          "costRank": 7,
+          "slug": "ferb",
+          "name": "Ferb",
+          "monthlyTotalUsd": 1010,
+          "annualTotalUsd": 12120,
+          "breakdown": {
+            "baseMonthlyUsd": 140,
+            "platformCutUsd": 375,
+            "cardProcessingUsd": 495,
+            "smsAndMarketingUsd": 0,
+            "brandedAppUsd": 0
+          }
+        },
+        {
+          "costRank": 8,
+          "slug": "mariana-tek",
+          "name": "Mariana Tek",
+          "monthlyTotalUsd": 1070,
+          "annualTotalUsd": 12840,
+          "breakdown": {
+            "baseMonthlyUsd": 575,
+            "platformCutUsd": 0,
+            "cardProcessingUsd": 495,
+            "smsAndMarketingUsd": 0,
+            "brandedAppUsd": 0
+          }
+        }
+      ]
+    },
+    "busy": {
+      "label": "Busy 2-3 Room Studio",
+      "assumptions": {
+        "activeMembers": 300,
+        "monthlyRevenueUsd": 35000,
+        "monthlySms": 400,
+        "brandedAppRequired": false,
+        "cardProcessingIncluded": true
+      },
+      "whosInAnnualSavingsVsRivalAverageUsd": 6321,
+      "platforms": [
+        {
+          "costRank": 1,
+          "slug": "whos-in",
+          "name": "Who's In Studio",
+          "monthlyTotalUsd": 1204,
+          "annualTotalUsd": 14449,
+          "breakdown": {
+            "baseMonthlyUsd": 49,
+            "platformCutUsd": 0,
+            "cardProcessingUsd": 1155,
+            "smsAndMarketingUsd": 0,
+            "brandedAppUsd": 0
+          }
+        },
+        {
+          "costRank": 2,
+          "slug": "teamup",
+          "name": "TeamUp",
+          "monthlyTotalUsd": 1483,
+          "annualTotalUsd": 17797,
+          "breakdown": {
+            "baseMonthlyUsd": 219,
+            "platformCutUsd": 0,
+            "cardProcessingUsd": 1155,
+            "smsAndMarketingUsd": 109,
+            "brandedAppUsd": 0
+          }
+        },
+        {
+          "costRank": 3,
+          "slug": "wellnessliving",
+          "name": "WellnessLiving",
+          "monthlyTotalUsd": 1583,
+          "annualTotalUsd": 18997,
+          "breakdown": {
+            "baseMonthlyUsd": 349,
+            "platformCutUsd": 0,
+            "cardProcessingUsd": 1225,
+            "smsAndMarketingUsd": 9,
+            "brandedAppUsd": 0
+          }
+        },
+        {
+          "costRank": 4,
+          "slug": "glofox",
+          "name": "ABC Glofox",
+          "monthlyTotalUsd": 1606,
+          "annualTotalUsd": 19273,
+          "breakdown": {
+            "baseMonthlyUsd": 375,
+            "platformCutUsd": 0,
+            "cardProcessingUsd": 1225,
+            "smsAndMarketingUsd": 6,
+            "brandedAppUsd": 0
+          }
+        },
+        {
+          "costRank": 5,
+          "slug": "mariana-tek",
+          "name": "Mariana Tek",
+          "monthlyTotalUsd": 1733,
+          "annualTotalUsd": 20797,
+          "breakdown": {
+            "baseMonthlyUsd": 575,
+            "platformCutUsd": 0,
+            "cardProcessingUsd": 1155,
+            "smsAndMarketingUsd": 3,
+            "brandedAppUsd": 0
+          }
+        },
+        {
+          "costRank": 6,
+          "slug": "mindbody",
+          "name": "Mindbody",
+          "monthlyTotalUsd": 1767,
+          "annualTotalUsd": 21205,
+          "breakdown": {
+            "baseMonthlyUsd": 499,
+            "platformCutUsd": 0,
+            "cardProcessingUsd": 1260,
+            "smsAndMarketingUsd": 8,
+            "brandedAppUsd": 0
+          }
+        },
+        {
+          "costRank": 7,
+          "slug": "momence",
+          "name": "Momence",
+          "monthlyTotalUsd": 1774,
+          "annualTotalUsd": 21283,
+          "breakdown": {
+            "baseMonthlyUsd": 199,
+            "platformCutUsd": 0,
+            "cardProcessingUsd": 1470,
+            "smsAndMarketingUsd": 105,
+            "brandedAppUsd": 0
+          }
+        },
+        {
+          "costRank": 8,
+          "slug": "ferb",
+          "name": "Ferb",
+          "monthlyTotalUsd": 2170,
+          "annualTotalUsd": 26041,
+          "breakdown": {
+            "baseMonthlyUsd": 140,
+            "platformCutUsd": 875,
+            "cardProcessingUsd": 1155,
+            "smsAndMarketingUsd": 0,
+            "brandedAppUsd": 0
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "open-software-pricing-benchmarks-2027",
+  "title": "Open Software Pricing Benchmarks (2027 Edition)",
+  "description": "CC BY 4.0 machine-readable 2027 pricing schedules, payment processing spreads, hidden-fee audits, and 100-point rubric scores across 36 vertical software platforms (12 studio, 12 club, and 12 event/conference tools).",
+  "version": "2027.1.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2027 Studio Management Software Pricing Report",
+      "path": "https://studiosoftwarereviews.org/reports/2027-studio-software-pricing-report/"
+    },
+    {
+      "title": "2027 Club Management Software Pricing Report",
+      "path": "https://clubsoftwarereviews.org/reports/2027-club-software-pricing-report/"
+    },
+    {
+      "title": "2027 Event & Conference Software Pricing Report",
+      "path": "https://eventsoftwarereviews.org/reports/2027-event-conference-software-pricing-report/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "studio-software-2027-json",
+      "path": "data/studio-software-2027.json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "studio-software-2027-csv",
+      "path": "data/studio-software-2027.csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "club-software-2027-json",
+      "path": "data/club-software-2027.json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "club-software-2027-csv",
+      "path": "data/club-software-2027.csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "event-software-2027-json",
+      "path": "data/event-software-2027.json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "event-software-2027-csv",
+      "path": "data/event-software-2027.csv",
+      "mediatype": "text/csv"
+    }
+  ]
+}

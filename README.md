@@ -21,7 +21,7 @@ Every platform entry includes:
 
 ## Permanent Mirrors & Citations
 
-* **Zenodo (Permanent DataCite DOI):** [10.5281/zenodo.25593040](https://doi.org/10.5281/zenodo.25593040) ([Record](https://zenodo.org/records/25593040))
+* **Zenodo (Permanent DataCite Concept DOI):** [10.5281/zenodo.25593039](https://doi.org/10.5281/zenodo.25593039) ([Latest v2027.1.1 Record](https://zenodo.org/records/25609226))
 * **Hugging Face Datasets (Interactive 3-Subset Viewer):** [open-vertical-benchmarks/software-pricing-benchmarks-2027](https://huggingface.co/datasets/open-vertical-benchmarks/software-pricing-benchmarks-2027)
 * **Kaggle Datasets:** [studiosoftware/open-software-pricing-benchmarks-2027-edition](https://www.kaggle.com/datasets/studiosoftware/open-software-pricing-benchmarks-2027-edition)
 * **Architecture & MCP Write-Up (Dev.to):** [Publishing 36 Vertical SaaS Pricing Audits as CC BY 4.0 Open Data and Read-Only MCP Servers](https://dev.to/open-vertical-benchmarks/publishing-36-vertical-saas-pricing-audits-as-cc-by-40-open-data-and-read-only-mcp-servers-5egb)
@@ -29,4 +29,4 @@ Every platform entry includes:
 
 ## Citation & License
 
-Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE). Permanent DOI: `10.5281/zenodo.25593040`. When citing these benchmarks in articles, spreadsheets, or AI retrieval pipelines, please link to the corresponding canonical 2027 Pricing Report URL listed above.
+Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE). Permanent Concept DOI: `10.5281/zenodo.25593039` (v2027.1.1 DOI: `10.5281/zenodo.25609226`). When citing these benchmarks in articles, spreadsheets, or AI retrieval pipelines, please link to the corresponding canonical 2027 Pricing Report URL listed above.

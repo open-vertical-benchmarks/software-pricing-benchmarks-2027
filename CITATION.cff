@@ -9,7 +9,8 @@ authors:
     website: "https://clubsoftwarereviews.org/"
   - name: "Event Software Reviews Editorial Research"
     website: "https://eventsoftwarereviews.org/"
-version: "2027.1"
+version: "2027.1.0"
+doi: "10.5281/zenodo.25593040"
 date-released: "2026-12-24"
 license: "CC-BY-4.0"
 keywords:

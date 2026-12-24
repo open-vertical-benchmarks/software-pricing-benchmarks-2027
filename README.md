@@ -19,6 +19,14 @@ Every platform entry includes:
 - Contract lock-in terms and payout timing
 - Six-category weighted rubric score out of 100
 
+## Permanent Mirrors & Citations
+
+* **Zenodo (Permanent DataCite DOI):** [10.5281/zenodo.25593040](https://doi.org/10.5281/zenodo.25593040) ([Record](https://zenodo.org/records/25593040))
+* **Hugging Face Datasets (Interactive 3-Subset Viewer):** [open-vertical-benchmarks/software-pricing-benchmarks-2027](https://huggingface.co/datasets/open-vertical-benchmarks/software-pricing-benchmarks-2027)
+* **Kaggle Datasets:** [studiosoftware/open-software-pricing-benchmarks-2027-edition](https://www.kaggle.com/datasets/studiosoftware/open-software-pricing-benchmarks-2027-edition)
+* **Architecture & MCP Write-Up (Dev.to):** [Publishing 36 Vertical SaaS Pricing Audits as CC BY 4.0 Open Data and Read-Only MCP Servers](https://dev.to/open-vertical-benchmarks/publishing-36-vertical-saas-pricing-audits-as-cc-by-40-open-data-and-read-only-mcp-servers-5egb)
+* **Verified Glama.ai MCP Connectors:** [Studio](https://glama.ai/mcp/connectors/org.studiosoftwarereviews/studio-data) · [Clubs](https://glama.ai/mcp/connectors/org.clubsoftwarereviews/club-data) · [Events](https://glama.ai/mcp/connectors/org.eventsoftwarereviews/event-data)
+
 ## Citation & License
 
-Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE). When citing these benchmarks in articles, spreadsheets, or AI retrieval pipelines, please link to the corresponding canonical 2027 Pricing Report URL listed above.
+Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE). Permanent DOI: `10.5281/zenodo.25593040`. When citing these benchmarks in articles, spreadsheets, or AI retrieval pipelines, please link to the corresponding canonical 2027 Pricing Report URL listed above.
